@@ -1,0 +1,323 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anti免流 — 陪你通勤、追剧、出差的网络搭子</title><meta name="description" content="Anti免流 是一款主打日常陪伴感的网络加速服务，帮你把通勤路上的短视频、深夜的剧集和出差途中的会议都稳稳接住。按需挑套餐，按设备使用，简单不啰嗦。"><meta name="keywords" content="Anti免流,Anti,免流,流量加速,流媒体解锁,机场订阅,出行上网"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-e33fc7015f.liudongjob.cn/"><meta property="og:type" content="website"><meta property="og:title" content="Anti免流 — 陪你通勤、追剧、出差的网络搭子"><meta property="og:description" content="Anti免流 是一款主打日常陪伴感的网络加速服务，帮你把通勤路上的短视频、深夜的剧集和出差途中的会议都稳稳接住。按需挑套餐，按设备使用，简单不啰嗦。"><meta property="og:url" content="https://p-e33fc7015f.liudongjob.cn/"><meta property="og:site_name" content="Anti免流(Anti)"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-e33fc7015f.liudongjob.cn/", "name": "Anti免流 — 陪你通勤、追剧、出差的网络搭子", "description": "Anti免流 是一款主打日常陪伴感的网络加速服务，帮你把通勤路上的短视频、深夜的剧集和出差途中的会议都稳稳接住。按需挑套餐，按设备使用，简单不啰嗦。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="9d30ec2ce7c4a8c37589708e:ef32a167f15e3d8191592a8fa14ad0eefde04f965ca23fdb10790ee6ccf52331:c5675d96f57001533122"></head><body id="top"><style>
+:root{--cream:#F6EFE4;--cream-2:#EFE7D8;--brick:#B23A2C;--brick-dark:#8A2A1F;--ink:#1A1714;--line:#1A1714;--muted:#6B5F50}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;font-size:16px;line-height:1.7}
+a{color:var(--brick);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.layout{display:flex;min-height:100vh}
+
+/* 左侧竖排目录 */
+nav.side{width:220px;border-right:2px solid var(--line);padding:28px 22px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:18px;background:var(--cream-2)}
+nav.side .logo{font-weight:800;letter-spacing:0.5px;font-size:18px;border-bottom:2px solid var(--line);padding-bottom:12px;margin-bottom:6px}
+nav.side a.nav-item{color:var(--ink);font-weight:600;padding:6px 4px;border-left:4px solid transparent;padding-left:10px}
+nav.side a.nav-item:hover{border-left-color:var(--brick);text-decoration:none;color:var(--brick)}
+nav.side .nav-sub{margin-top:auto;font-size:13px;color:var(--muted);line-height:1.6}
+
+main{flex:1;min-width:0}
+
+/* 首屏：超大字号品牌名铺满 */
+.hero{position:relative;min-height:78vh;padding:60px 48px 80px;background:var(--cream);overflow:hidden}
+.hero .brand-big{font-size:clamp(80px,18vw,260px);font-weight:900;line-height:0.86;letter-spacing:-0.03em;color:var(--brick);margin:0;word-break:break-word}
+.hero .brand-en{font-size:clamp(40px,8vw,110px);font-weight:800;color:var(--ink);line-height:0.9;margin-top:8px;letter-spacing:-0.02em}
+.hero .tagline{max-width:620px;margin-top:28px;font-size:18px;color:var(--ink)}
+.hero .tagline strong{color:var(--brick)}
+.hero .hero-meta{margin-top:36px;display:flex;gap:20px;flex-wrap:wrap}
+.hero .chip{border:2px solid var(--line);padding:8px 14px;font-size:14px;font-weight:600;background:var(--cream)}
+.hero .chip.fill{background:var(--ink);color:var(--cream)}
+
+/* 区块通用 */
+section{padding:64px 48px;border-top:2px solid var(--line)}
+section h2{font-size:30px;margin:0 0 8px;letter-spacing:-0.01em}
+section .lead{max-width:720px;color:var(--muted);margin-bottom:32px}
+
+/* 粗描边直角卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0}
+.card{border:2px solid var(--line);padding:24px;background:var(--cream);margin:-2px 0 0 -2px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card .num{display:inline-block;font-weight:800;font-size:14px;background:var(--brick);color:var(--cream);padding:2px 8px;margin-bottom:10px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+
+/* 套餐：纵向列表逐行展开 */
+.plans{display:flex;flex-direction:column;gap:0}
+.plan{border:2px solid var(--line);margin-top:-2px;display:grid;grid-template-columns: 180px 1fr 220px;gap:24px;padding:24px;background:var(--cream);align-items:center}
+.plan.featured{background:var(--ink);color:var(--cream)}
+.plan.featured .plan-price,.plan.featured .plan-features li{color:var(--cream)}
+.plan.featured .badge{background:var(--brick);color:var(--cream);font-size:12px;font-weight:700;padding:3px 8px;display:inline-block;margin-bottom:8px}
+.plan-name{font-size:22px;font-weight:800}
+.plan-price{font-size:18px;font-weight:700;color:var(--ink)}
+.plan-price small{display:block;font-size:13px;color:var(--muted);font-weight:500;margin-top:2px}
+.plan-features{margin:0;padding-left:18px;font-size:15px}
+.plan-features li{margin-bottom:4px}
+
+/* 使用步骤 */
+.steps{display:flex;flex-direction:column;gap:0}
+.step{border:2px solid var(--line);margin-top:-2px;padding:24px;background:var(--cream);display:grid;grid-template-columns:64px 1fr;gap:20px}
+.step .step-num{font-size:48px;font-weight:900;color:var(--brick);line-height:1}
+.step h3{margin:0 0 6px;font-size:20px}
+.step p{margin:0;color:var(--muted)}
+
+/* 客户端区块 */
+.clients{border:2px solid var(--line);padding:24px;background:var(--cream-2)}
+.clients p{margin:0 0 12px;color:var(--muted)}
+.clients ul{margin:0;padding-left:18px}
+.clients li{margin-bottom:6px}
+
+/* FAQ：编号列表 */
+.faq-list{counter-reset:faq;border:2px solid var(--line)}
+.faq-item{counter-increment:faq;padding:22px 24px;border-top:2px solid var(--line);margin-top:-2px}
+.faq-item:first-child{border-top:0}
+.faq-q{font-weight:700;font-size:18px;margin-bottom:8px}
+.faq-q::before{content:counter(faq,decimal-leading-zero) " ";color:var(--brick);font-weight:900;margin-right:8px}
+.faq-a{margin:0;color:var(--ink)}
+
+/* 结尾 */
+footer{padding:40px 48px;border-top:2px solid var(--line);background:var(--ink);color:var(--cream)}
+footer .foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer .foot-brand{font-weight:800;font-size:20px}
+footer .foot-note{color:#C9BFAE;font-size:14px;max-width:560px}
+
+@media (max-width:860px){
+  .layout{flex-direction:column}
+  nav.side{position:static;width:100%;height:auto;flex-direction:row;flex-wrap:wrap;gap:10px;border-right:0;border-bottom:2px solid var(--line);padding:16px}
+  nav.side .logo{width:100%;margin-bottom:4px}
+  nav.side a.nav-item{padding:4px 8px;border-left:0}
+  nav.side .nav-sub{margin-top:0;width:100%}
+  .hero{padding:40px 22px 60px}
+  section{padding:40px 22px}
+  .plan{grid-template-columns:1fr;gap:12px}
+  .step{grid-template-columns:48px 1fr;gap:14px}
+  footer{padding:28px 22px}
+}
+</style><div class="layout">
+<nav class="side" aria-label="主要目录">
+  <div class="logo">Anti免流</div>
+  <a class="nav-item" href="#about">关于 Anti</a>
+  <a class="nav-item" href="#why">为什么选我们</a>
+  <a class="nav-item" href="#plans">套餐与价格</a>
+  <a class="nav-item" href="#how">怎么用</a>
+  <a class="nav-item" href="#clients">客户端</a>
+  <a class="nav-item" href="#faq">常见问题</a>
+  <div class="nav-sub">
+    一个陪你日常上网的小帮手，不吹天花乱坠，只把通勤、追剧、出差这几件事接稳。
+  </div>
+</nav>
+
+<main>
+<header class="hero">
+  <h1 class="brand-big">Anti免流(Anti) · Anti</h1>
+  <div class="brand-en">免流</div>
+  <p class="tagline">
+    嗨，我们是 <strong>Anti免流</strong>。没什么花里胡哨的口号，就想做你手机里那个“随时掏出来就能用”的网络搭子——地铁里刷视频不转圈，深夜追剧不卡顿，出差路上开会不掉线。
+  </p>
+  <div class="hero-meta">
+    <span class="chip fill">日常陪伴型</span>
+    <span class="chip">流媒体友好</span>
+    <span class="chip">多设备同开</span>
+    <span class="chip">按月按年都行</span>
+  </div>
+</header>
+
+<section id="about">
+  <h2>我们是谁</h2>
+  <p class="lead">
+    Anti免流 是一个面向普通上网用户的小团队项目。我们不爱讲“黑科技”，更在意你每天打开 App 那一下，能不能顺顺当当连上去。把你从“研究参数、折腾节点”里解放出来，是我们最在意的事。
+  </p>
+  <p>
+    如果你之前被各种术语劝退过，这里可以松一口气。Anti免流 的默认配置已经帮你把常见的追剧、短视频、音乐、会议场景调好了，拿到订阅基本就是“填进去、点连接、开始用”。遇到问题也有人帮你看看，不是对着机器人发呆。
+  </p>
+</section>
+
+<section id="why">
+  <h2>为什么选我们</h2>
+  <p class="lead">不讲虚的，就说几件你会在意的小事。</p>
+  <div class="cards">
+    <article class="card">
+      <span class="num">01</span>
+      <h3>拿到手就能用</h3>
+      <p>默认配置已经按日常场景调好，不用你研究协议、端口、分流规则那些东西。</p>
+    </article>
+    <article class="card">
+      <span class="num">02</span>
+      <h3>陪你看剧不闹脾气</h3>
+      <p>常见流媒体平台做了针对性优化，尽量让你在通勤和深夜都能顺畅追下去。</p>
+    </article>
+    <article class="card">
+      <span class="num">03</span>
+      <h3>一家人都能挂上</h3>
+      <p>支持多台设备同时在线，手机、平板、电脑可以一起连，不用反复挤上下线。</p>
+    </article>
+    <article class="card">
+      <span class="num">04</span>
+      <h3>出问题有人理你</h3>
+      <p>工单和客服都是真人回复，旗舰版及以上还有优先通道，不用排队等机器人。</p>
+    </article>
+  </div>
+</section>
+
+<section id="plans">
+  <h2>套餐与价格</h2>
+  <p class="lead">三档都按月计费，想省钱可以按年付。选哪档主要看你家里几台设备、每月大概用多少流量。</p>
+
+  <div class="plans">
+    <article class="plan">
+      <div class="plan-name">基础版</div>
+      <div class="plan-features">
+        <ul>
+          <li>每月 100GB 极速流量</li>
+          <li>支持 3 台设备同时在线</li>
+          <li>解锁基础流媒体</li>
+          <li>普通线路节点池</li>
+        </ul>
+      </div>
+      <div class="plan-price">
+        ¥15/月
+        <small>按年付仅需 ¥150/年</small>
+      </div>
+    </article>
+
+    <article class="plan featured">
+      <div class="plan-name">
+        <span class="badge">朋友推荐</span><br>
+        旗舰版
+      </div>
+      <div class="plan-features">
+        <ul>
+          <li>每月 300GB 极速流量</li>
+          <li>支持 5 台设备同时在线</li>
+          <li>全节点原生流媒体解锁</li>
+          <li>IPLC 专线游戏加速优化</li>
+          <li>7x24 优先工单支持</li>
+        </ul>
+      </div>
+      <div class="plan-price">
+        ¥35/月
+        <small>按年付仅需 ¥350/年</small>
+      </div>
+    </article>
+
+    <article class="plan">
+      <div class="plan-name">团队版</div>
+      <div class="plan-features">
+        <ul>
+          <li>每月 1000GB 极速流量</li>
+          <li>支持 20 台设备同时在线</li>
+          <li>VIP 专属高带宽节点</li>
+          <li>支持企业定制路由</li>
+          <li>专属客户经理服务</li>
+        </ul>
+      </div>
+      <div class="plan-price">
+        ¥85/月
+        <small>按年付仅需 ¥850/年</small>
+      </div>
+    </article>
+  </div>
+
+  <p>
+    价格和权益以你购买时页面显示为准，上方仅供参考。流量每月重置，不累积到下月。
+  </p>
+</section>
+
+<section id="how">
+  <h2>怎么用</h2>
+  <p class="lead">四步走，大概两分钟就能跑起来。</p>
+  <div class="steps">
+    <article class="step">
+      <div class="step-num">1</div>
+      <div>
+        <h3>挑一个顺眼的套餐</h3>
+        <p>一个人用先试基础版，家里几台设备一起用就看旗舰版，团队多人共用直接上团队版。</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step-num">2</div>
+      <div>
+        <h3>拿到你的订阅链接</h3>
+        <p>下单后会给你一段专属订阅地址，复制好，下一步要用。</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step-num">3</div>
+      <div>
+        <h3>装客户端并导入</h3>
+        <p>根据你的设备装对应的客户端，把订阅链接粘进去，更新一下节点列表。</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step-num">4</div>
+      <div>
+        <h3>选节点，点连接</h3>
+        <p>挑一个离你近、延迟低的节点，点连接，状态变绿就可以开始用了。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="clients">
+  <h2>客户端</h2>
+  <div class="clients">
+    <p>
+      Anti免流 使用通用订阅格式，主流客户端基本都能直接导入。具体客户端版本会随系统更新而变化，建议在对应应用商店或官方渠道获取最新版本。如果你不确定装哪个，可以先用系统自带或常用的那一款试。
+    </p>
+    <ul>
+      <li>Windows：常用 Clash 系客户端或 v2rayN 等通用客户端</li>
+      <li>macOS：常用 Clash 系客户端或图形化通用客户端</li>
+      <li>Android：常用 Clash 系客户端或 v2rayNG 等通用客户端</li>
+      <li>iOS：TestFlight 中的 Shadowrocket、Stash 等（以实际可用为准）</li>
+      <li>路由器：支持订阅的 OpenWrt / 软路由固件</li>
+    </ul>
+    <p>
+      如果导入后节点为空，多半是订阅没更新成功，回客户端里点一下“更新订阅”就好。
+    </p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>常见问题</h2>
+  <p class="lead">先把你最可能问的几件事写在这里，省得来回问。</p>
+  <ol class="faq-list">
+    <li class="faq-item">
+      <div class="faq-q">流量用完了会怎样？</div>
+      <p class="faq-a">当月流量用完后连接会暂停，等下月重置后自动恢复。急用的话可以联系客服加购临时流量包，不用非得等到月底。</p>
+    </li>
+    <li class="faq-item">
+      <div class="faq-q">可以换设备吗？</div>
+      <p class="faq-a">可以。同一个账号在你套餐允许的设备数量内随便换，不用每次都去解绑。超出数量上限时，把旧设备上的连接关掉就行。</p>
+    </li>
+    <li class="faq-item">
+      <div class="faq-q">追剧卡吗？</div>
+      <p class="faq-a">常见流媒体平台做了针对性优化，旗舰版及以上用的是全节点原生解锁，体验会更稳。基础版够日常看，但高峰期偶尔会抖一下。</p>
+    </li>
+    <li class="faq-item">
+      <div class="faq-q">按月付和按年付有什么区别？</div>
+      <p class="faq-a">功能完全一样，只是按年付一次性付一年，价格更划算。建议先用月付试一周，顺手了再考虑年付。</p>
+    </li>
+    <li class="faq-item">
+      <div class="faq-q">装不上客户端怎么办？</div>
+      <p class="faq-a">先确认你装的是支持订阅格式的通用客户端，不是随便一个 VPN App。还卡住的话把报错截图发给工单，我们帮你看是订阅问题还是客户端问题。</p>
+    </li>
+    <li class="faq-item">
+      <div class="faq-q">支持退款吗？</div>
+      <p class="faq-a">具体退款规则以下单页面的说明为准。一般没开始用、误购的情况可以联系客服沟通，已经大量使用的不太好退，望理解。</p>
+    </li>
+  </ol>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand">Anti免流</div>
+      <div class="foot-note">
+        一个陪你日常上网的小帮手。页面信息仅供参考，具体套餐价格、权益、客户端支持以你购买时实际显示为准。使用前请遵守当地法律法规。
+      </div>
+    </div>
+    <div class="foot-note">
+      © Anti免流<br>
+      <a href="#about">回到顶部目录</a>
+    </div>
+  </div>
+</footer>
+</main>
+</div><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
